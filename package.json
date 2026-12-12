@@ -1,0 +1,29 @@
+{
+  "name": "homebridge-petsure",
+  "displayName": "PetSure",
+  "version": "1.0.1",
+  "description": "Homebridge plugin for Sure Petcare: pet occupancy sensors and optional cat flap lock control.",
+  "main": "index.js",
+  "license": "MIT",
+  "keywords": [
+    "homebridge-plugin",
+    "homebridge",
+    "sure petcare",
+    "surepet",
+    "cat flap",
+    "pet door",
+    "occupancy"
+  ],
+  "engines": {
+    "homebridge": "^1.6.0 || ^2.0.0-beta.0",
+    "node": "^18.20.4 || ^20.15.1 || ^22"
+  },
+  "files": [
+    "index.js",
+    "accessories",
+    "lib",
+    "config.schema.json",
+    "README.md",
+    "LICENSE"
+  ]
+}
